@@ -20,3 +20,5 @@ switchuvm(struct proc *p) -> switchuvm(struct thread *t) (change implementation 
 * tid (globally is best);
 * pointer to trapframe;
 * context pointer;
+
+*add implementations to pinit (function that executes once onxv6 startup)*
